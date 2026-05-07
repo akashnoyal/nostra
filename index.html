@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Modern E-commerce</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+
+    <nav class="bg-gray-900 text-white flex justify-between items-center p-5 shadow-lg sticky top-0 z-50">
+
+        <h1 class="text-3xl font-bold">
+            Nostra
+        </h1>
+
+        <ul class="hidden md:flex gap-8 items-center">
+
+            <li>
+                <a href="index.html"
+                    class="hover:text-blue-400 transition duration-300">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="collections.html"
+                    class="hover:text-blue-400 transition duration-300">
+                    Collections
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html"
+                    class="hover:text-blue-400 transition duration-300">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Mobile Menu Icon -->
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-7 md:hidden">
+
+            <path stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+
+        </svg>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="bg-gray-100 p-10 md:p-20 flex flex-col md:flex-row items-center justify-between gap-10">
+
+        <div class="md:w-1/2">
+
+            <p class="text-blue-600 font-semibold mb-3">
+                Trending Collection 2026
+            </p>
+
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-800 leading-tight">
+                Discover Your Perfect Style
+            </h1>
+
+            <p class="mt-5 text-gray-600 text-lg">
+                Explore premium fashion collections with modern trends and elegant designs.
+            </p>
+
+            <div class="mt-8 flex gap-4">
+
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition duration-300">
+                    Shop Now
+                </button>
+
+                <button class="border border-gray-700 px-6 py-3 rounded-lg hover:bg-gray-200 transition duration-300">
+                    Explore
+                </button>
+
+            </div>
+
+            <p class="mt-6 text-gray-500">
+                500+ Products | 1000+ Customers
+            </p>
+
+        </div>
+
+        <div class="md:w-1/2 flex justify-center">
+
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=700"
+                alt="Fashion"
+                class="rounded-2xl shadow-2xl w-[500px]">
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="text-center p-10 bg-white">
+
+        <h1 class="text-4xl font-bold text-gray-800">
+            Why Choose Us
+        </h1>
+
+        <p class="mt-3 text-gray-500">
+            Premium quality products with modern fashion trends
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
+
+            <div class="shadow-lg p-8 rounded-2xl hover:scale-105 transition duration-300 bg-gray-50">
+
+                <h2 class="text-2xl font-bold mb-3">
+                    Premium Quality
+                </h2>
+
+                <p class="text-gray-500">
+                    High-quality materials designed for comfort and durability.
+                </p>
+
+            </div>
+
+            <div class="shadow-lg p-8 rounded-2xl hover:scale-105 transition duration-300 bg-gray-50">
+
+                <h2 class="text-2xl font-bold mb-3">
+                    Fast Delivery
+                </h2>
+
+                <p class="text-gray-500">
+                    Quick and secure shipping to your doorstep.
+                </p>
+
+            </div>
+
+            <div class="shadow-lg p-8 rounded-2xl hover:scale-105 transition duration-300 bg-gray-50">
+
+                <h2 class="text-2xl font-bold mb-3">
+                    24/7 Support
+                </h2>
+
+                <p class="text-gray-500">
+                    Dedicated support team ready to assist anytime.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Featured Products -->
+
+    <section class="p-10 bg-gray-100">
+
+        <h1 class="text-4xl font-bold text-center text-gray-800">
+            Featured Products
+        </h1>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mt-10">
+
+            <!-- Product 1 -->
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+
+                <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500"
+                    alt="Hoodie"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-5">
+
+                    <h2 class="text-xl font-bold">
+                        Oversized Hoodie
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Premium cotton hoodie
+                    </p>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <p class="text-blue-600 font-bold text-xl">
+                            $49
+                        </p>
+
+                        <button class="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                    alt="Sneakers"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-5">
+
+                    <h2 class="text-xl font-bold">
+                        Sneakers
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Stylish running shoes
+                    </p>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <p class="text-blue-600 font-bold text-xl">
+                            $79
+                        </p>
+
+                        <button class="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500"
+                    alt="Jacket"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-5">
+
+                    <h2 class="text-xl font-bold">
+                        Denim Jacket
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Modern fashion wear
+                    </p>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <p class="text-blue-600 font-bold text-xl">
+                            $65
+                        </p>
+
+                        <button class="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 4 -->
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500"
+                    alt="Bag"
+                    class="w-full h-72 object-cover">
+
+                <div class="p-5">
+
+                    <h2 class="text-xl font-bold">
+                        Leather Bag
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Elegant premium handbag
+                    </p>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <p class="text-blue-600 font-bold text-xl">
+                            $59
+                        </p>
+
+                        <button class="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Customer Reviews -->
+
+    <section class="p-10 bg-white">
+
+        <h1 class="text-4xl font-bold text-center text-gray-800">
+            Customer Reviews
+        </h1>
+
+        <div class="grid md:grid-cols-2 gap-8 mt-10">
+
+            <div class="bg-gray-900 text-white p-8 rounded-2xl shadow-lg">
+
+                <p>
+                    Amazing quality products and very fast delivery.
+                </p>
+
+                <h2 class="text-yellow-400 font-bold mt-4">
+                    - Jennifer
+                </h2>
+
+            </div>
+
+            <div class="bg-gray-900 text-white p-8 rounded-2xl shadow-lg">
+
+                <p>
+                    Stylish collections with premium materials.
+                </p>
+
+                <h2 class="text-yellow-400 font-bold mt-4">
+                    - David
+                </h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+
+    <section class="text-center p-10 bg-gray-100">
+
+        <h1 class="text-4xl font-bold text-gray-800">
+            Join Our Newsletter
+        </h1>
+
+        <p class="mt-3 text-gray-500">
+            Signup for discounts, updates, and exclusive offers
+        </p>
+
+        <input type="text"
+            placeholder="Enter your email"
+            class="border border-gray-400 p-4 w-[90%] md:w-[50%] mt-6 rounded-lg">
+
+        <br>
+
+        <button class="bg-blue-600 text-white px-8 py-3 mt-5 rounded-lg hover:bg-blue-700 transition duration-300">
+            Subscribe
+        </button>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="bg-gray-900 text-white p-10">
+
+        <h1 class="text-4xl font-bold">
+            Nostra
+        </h1>
+
+        <p class="mt-4 text-gray-300">
+            Premium fashion collections for modern lifestyles.
+        </p>
+
+        <p class="mt-4 text-gray-400">
+            © 2026 Nostra.com
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
